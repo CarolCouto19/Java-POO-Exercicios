@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Java-POO-Exercicios.iml" filepath="$PROJECT_DIR$/.idea/Java-POO-Exercicios.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Java-POO-Exercicios/SistemaBancario/SistemaBancario.iml" filepath="$PROJECT_DIR$/Java-POO-Exercicios/SistemaBancario/SistemaBancario.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Java-POO-Exercicios/SistemaCadastroProdutos/SistemaCadastroProdutos.iml" filepath="$PROJECT_DIR$/Java-POO-Exercicios/SistemaCadastroProdutos/SistemaCadastroProdutos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Java-POO-Exercicios/SistemaEscolar/SistemaEscolar.iml" filepath="$PROJECT_DIR$/Java-POO-Exercicios/SistemaEscolar/SistemaEscolar.iml" />
+    </modules>
+  </component>
+</project>
